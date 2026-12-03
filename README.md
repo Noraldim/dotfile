@@ -217,7 +217,7 @@ If there's no `.c.`, that's the plain i3lock, so don't link it.
 ```bash
 cp -r ~/.config ~/config-backup
 
-git clone https://github.com/YOUR-USERNAME/dotfile.git
+git clone https://github.com/noraldim/dotfile.git
 cd dotfile
 cp -r .config/. ~/.config/
 mkdir -p ~/Wall && cp -r Wall/themes ~/Wall/
