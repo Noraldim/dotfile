@@ -1,0 +1,6 @@
+/* compact single-column menu used by the power / wifi / audio scripts */
+@import "~/.config/rofi/config.rasi"
+window   { width: 420px; }
+mainbox  { children: [ inputbar, message, listview ]; }
+listview { columns: 1; lines: 8; fixed-height: false; }
+element-icon { size: 0; }

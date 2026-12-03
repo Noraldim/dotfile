@@ -1,0 +1,10 @@
+/* big horizontal icon buttons */
+@import "~/.config/rofi/config.rasi"
+window   { width: 640px; }
+mainbox  { children: [ inputbar, listview ]; }
+inputbar { children: [ prompt ]; }
+listview { columns: 5; lines: 1; spacing: 12px; fixed-height: false; }
+element  { padding: 26px 0; border-radius: @radius; background-color: @mantle; }
+element-text { font: "JetBrainsMono Nerd Font 26"; horizontal-align: 0.5; }
+element selected.normal { background-color: @mauve; text-color: @crust; border: 0; }
+element-icon { size: 0; }

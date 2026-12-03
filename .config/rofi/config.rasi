@@ -1,0 +1,72 @@
+configuration {
+    modi: "drun,window,run";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    drun-display-format: "{name}";
+    display-drun: "󰀻  Apps";
+    display-window: "󰖯  Windows";
+    display-run: "󰆍  Run";
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+@theme "/dev/null"
+@import "themes/colors.rasi"
+
+window {
+    location: center;
+    anchor: center;
+    width: 640px;
+    border: 2px solid;
+    border-color: @mauve;
+    border-radius: @radius;
+    background-color: @base;
+}
+
+mainbox {
+    padding: 18px;
+    spacing: 14px;
+    children: [ inputbar, mode-switcher, listview ];
+}
+
+inputbar {
+    padding: 12px 16px;
+    spacing: 10px;
+    border-radius: @radius-s;
+    background-color: @surface0;
+    children: [ prompt, entry ];
+}
+prompt { text-color: @mauve; }
+entry  { placeholder: "Search…"; placeholder-color: @overlay0; cursor: text; }
+
+mode-switcher { spacing: 10px; }
+button {
+    padding: 6px;
+    border-radius: @radius-s;
+    background-color: @mantle;
+    text-color: @subtext;
+    cursor: pointer;
+}
+button selected { background-color: @mauve; text-color: @crust; }
+
+listview {
+    columns: 2;
+    lines: 7;
+    spacing: 6px;
+    fixed-height: true;
+    scrollbar: false;
+    cursor: default;
+}
+element {
+    padding: 9px 12px;
+    spacing: 12px;
+    border-radius: @radius-s;
+    cursor: pointer;
+}
+element normal.normal, element alternate.normal { background-color: transparent; }
+element selected.normal { background-color: @surface0; text-color: @mauve; border: 0 0 0 3px; border-color: @mauve; }
+element-icon { size: 26px; cursor: inherit; }
+element-text { vertical-align: 0.5; cursor: inherit; text-color: inherit; }
+
+message { padding: 10px; border-radius: @radius-s; background-color: @surface0; }

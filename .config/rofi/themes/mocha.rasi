@@ -1,0 +1,19 @@
+/* Catppuccin Mocha — shared colours for all rofi menus */
+* {
+    crust:    #11111bff;
+    mantle:   #181825ff;
+    base:     #1e1e2ef0;
+    surface0: #313244ff;
+    surface1: #45475aff;
+    overlay0: #6c7086ff;
+    text:     #cdd6f4ff;
+    subtext:  #a6adc8ff;
+    mauve:    #cba6f7ff;
+    blue:     #89b4faff;
+    pink:     #f5c2e7ff;
+    red:      #f38ba8ff;
+
+    background-color: transparent;
+    text-color:       @text;
+    font:             "JetBrainsMono Nerd Font 11";
+}

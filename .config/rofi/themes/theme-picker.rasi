@@ -1,0 +1,10 @@
+/* theme picker: big wallpaper thumbnails in a grid */
+@import "~/.config/rofi/config.rasi"
+window   { width: 1000px; }
+mainbox  { children: [ inputbar, message, listview ]; }
+inputbar { children: [ prompt, entry ]; }
+listview { columns: 3; lines: 2; scrollbar: true; flow: horizontal; spacing: 14px; fixed-height: true; fixed-columns: true; }
+element  { orientation: vertical; padding: 10px; spacing: 8px; border-radius: @radius; }
+element selected.normal { background-color: @surface0; text-color: @mauve; border: 2px; border-color: @mauve; }
+element-icon { size: 170px; horizontal-align: 0.5; }
+element-text { horizontal-align: 0.5; }

@@ -1,0 +1,77 @@
+{
+  "_comment": "Palette slot names are shared by every app config. 'mauve' = main accent. anim = smooth | snappy | gentle | bouncy | zoom",
+
+  "catppuccin-mocha": {
+    "title": "Catppuccin Mocha", "anim": "smooth", "radius": 12, "gaps": 10, "border": 2, "wall": "waves",
+    "crust": "#11111b", "mantle": "#181825", "base": "#1e1e2e", "surface0": "#313244", "surface1": "#45475a",
+    "overlay0": "#6c7086", "text": "#cdd6f4", "subtext": "#a6adc8",
+    "mauve": "#cba6f7", "pink": "#f5c2e7", "blue": "#89b4fa", "sapphire": "#74c7ec", "teal": "#94e2d5",
+    "green": "#a6e3a1", "yellow": "#f9e2af", "peach": "#fab387", "red": "#f38ba8",
+    "ansi": ["#45475a","#f38ba8","#a6e3a1","#f9e2af","#89b4fa","#f5c2e7","#94e2d5","#bac2de",
+             "#585b70","#f38ba8","#a6e3a1","#f9e2af","#89b4fa","#f5c2e7","#94e2d5","#a6adc8"]
+  },
+
+  "tokyo-night": {
+    "title": "Tokyo Night", "anim": "snappy", "radius": 8, "gaps": 8, "border": 2, "wall": "city",
+    "crust": "#101014", "mantle": "#16161e", "base": "#1a1b26", "surface0": "#24283b", "surface1": "#414868",
+    "overlay0": "#565f89", "text": "#c0caf5", "subtext": "#a9b1d6",
+    "mauve": "#bb9af7", "pink": "#ff79c6", "blue": "#7aa2f7", "sapphire": "#7dcfff", "teal": "#73daca",
+    "green": "#9ece6a", "yellow": "#e0af68", "peach": "#ff9e64", "red": "#f7768e",
+    "ansi": ["#15161e","#f7768e","#9ece6a","#e0af68","#7aa2f7","#bb9af7","#7dcfff","#a9b1d6",
+             "#414868","#f7768e","#9ece6a","#e0af68","#7aa2f7","#bb9af7","#7dcfff","#c0caf5"]
+  },
+
+  "rose-pine": {
+    "title": "Rosé Pine", "anim": "gentle", "radius": 16, "gaps": 14, "border": 2, "wall": "moon",
+    "crust": "#100f17", "mantle": "#1f1d2e", "base": "#191724", "surface0": "#26233a", "surface1": "#403d52",
+    "overlay0": "#6e6a86", "text": "#e0def4", "subtext": "#908caa",
+    "mauve": "#c4a7e7", "pink": "#ebbcba", "blue": "#9ccfd8", "sapphire": "#9ccfd8", "teal": "#9ccfd8",
+    "green": "#56949f", "yellow": "#f6c177", "peach": "#ebbcba", "red": "#eb6f92",
+    "ansi": ["#26233a","#eb6f92","#31748f","#f6c177","#9ccfd8","#c4a7e7","#ebbcba","#e0def4",
+             "#6e6a86","#eb6f92","#31748f","#f6c177","#9ccfd8","#c4a7e7","#ebbcba","#e0def4"]
+  },
+
+  "gruvbox": {
+    "title": "Gruvbox Retro", "anim": "bouncy", "radius": 4, "gaps": 8, "border": 3, "wall": "sunset",
+    "crust": "#1d2021", "mantle": "#1d2021", "base": "#282828", "surface0": "#3c3836", "surface1": "#504945",
+    "overlay0": "#7c6f64", "text": "#ebdbb2", "subtext": "#d5c4a1",
+    "mauve": "#fabd2f", "pink": "#d3869b", "blue": "#83a598", "sapphire": "#83a598", "teal": "#8ec07c",
+    "green": "#b8bb26", "yellow": "#fabd2f", "peach": "#fe8019", "red": "#fb4934",
+    "ansi": ["#282828","#cc241d","#98971a","#d79921","#458588","#b16286","#689d6a","#a89984",
+             "#928374","#fb4934","#b8bb26","#fabd2f","#83a598","#d3869b","#8ec07c","#ebdbb2"]
+  },
+
+  "nord": {
+    "title": "Nord Aurora", "anim": "zoom", "radius": 10, "gaps": 12, "border": 2, "wall": "aurora",
+    "crust": "#242933", "mantle": "#2e3440", "base": "#2e3440", "surface0": "#3b4252", "surface1": "#434c5e",
+    "overlay0": "#4c566a", "text": "#eceff4", "subtext": "#d8dee9",
+    "mauve": "#88c0d0", "pink": "#b48ead", "blue": "#81a1c1", "sapphire": "#5e81ac", "teal": "#8fbcbb",
+    "green": "#a3be8c", "yellow": "#ebcb8b", "peach": "#d08770", "red": "#bf616a",
+    "ansi": ["#3b4252","#bf616a","#a3be8c","#ebcb8b","#81a1c1","#b48ead","#88c0d0","#e5e9f0",
+             "#4c566a","#bf616a","#a3be8c","#ebcb8b","#81a1c1","#b48ead","#8fbcbb","#eceff4"]
+  },
+
+  "_images": "---- tweaks for the pictures in ~/Wall/themes (any field left out comes from the picture) ----",
+
+  "img-one":   { "title": "󰋩 Jujutsu Street",  "anim": "smooth", "radius": 12, "gaps": 10 },
+  "img-two":   { "title": "󰋩 FamilyMart Crew", "anim": "bouncy", "radius": 12, "gaps": 10 },
+  "img-three": { "title": "󰋩 Classroom Nap",   "anim": "gentle", "radius": 16, "gaps": 14 },
+  "img-four":  { "title": "󰋩 Kimono Sunlight", "anim": "gentle", "radius": 18, "gaps": 14 },
+  "img-five":  { "title": "󰋩 Vinland Fire",    "anim": "snappy", "radius": 4,  "gaps": 8, "border": 3 },
+
+  "img-gojo": {
+    "title": "󰋩 Six Eyes Blue", "anim": "zoom", "radius": 12, "gaps": 12,
+    "crust": "#0a0e15", "mantle": "#0f1520", "base": "#121a26", "surface0": "#1c2635", "surface1": "#283448",
+    "overlay0": "#5f7190", "text": "#e6eef8", "subtext": "#b4c2d6",
+    "mauve": "#6fb8ff", "pink": "#f4a8c8", "blue": "#7aa8ff", "sapphire": "#6fd0ff", "teal": "#7fe0d0",
+    "green": "#9be39b", "yellow": "#f2d68a", "peach": "#f5b08a", "red": "#f2788a"
+  },
+
+  "img-six": {
+    "title": "󰋩 Silver Chains", "anim": "smooth", "radius": 3, "gaps": 8, "border": 2,
+    "crust": "#0b0b0d", "mantle": "#111113", "base": "#161618", "surface0": "#232326", "surface1": "#313136",
+    "overlay0": "#6c6c75", "text": "#ececf0", "subtext": "#b8b8c0",
+    "mauve": "#d6d9e0", "pink": "#c9a9b8", "blue": "#9fb4cc", "sapphire": "#a9c6d6", "teal": "#a5c9c2",
+    "green": "#a9c7a3", "yellow": "#d9cfa3", "peach": "#d4b19e", "red": "#d98a8f"
+  }
+}
